@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./CSS/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+    <title>Game</title>
+</head>
+<body>
+
+    <!-- Player One Name Start -->
+    <div class="game-container" id="playerOnen">
+        <h1 class="heading">Wanna Play game?</h1>
+        <form>
+            <input 
+            id="playerOneNumberInput"
+            class="game-input"
+            type="text"
+            placeholder="What is your name?(player-1)"
+           />
+        </form>
+<button id="playerOneBtn" class="game-btn">
+    Start Game
+</button>
+
+<h2 id="playerOneError" class="error-message" hidden>
+    Name Is Missing
+</h2>
+</div>
+<!-- Player One Name End -->
+
+<!-- Player One Input Start -->
+<div class="game-container" id="playerOneNumber" hidden>
+    <h1 id="playerOneNumHeading" class="heading">
+        player - 1
+</h1>
+
+<form>
+    <input
+    id="playerOneNumInput"
+    class="game-input"
+    type="text"
+    placeholder="Give a number"
+/>
+</form>
+<button id="playerOneNumBtn" class="game-btn">
+    Let's Play
+</button>
+<h2 id="playerOneNumError" class="error-message" hidden>
+    Please give a number
+</h2>
+
+</div>
+
+<!-- Player One Input End -->
+
+<!-- Player Two Name Start -->
+
+<div class="game-container" id="playerTwoName" hidden>
+    <h1 class="heading">Wanna Play game</h1>
+    <form>
+        <input
+        id="playerTwoNameInput"
+        class="game-input"
+        type="text"
+        placeholder="What is your name?(player-2)"
+        />
+        <button id="playerTwoNameBtn" class="game-btn">Start Game
+
+        </button>
+        <h2 id="playerTwoNameError" class="error-message" hidden>
+       Name Is Missing  
+        </h2>
+    </form>
+
+</div>
+
+<!-- Player Two Name end -->
+
+<!-- Player Two Input Start -->
+
+<div class="game-container" id="playerOneNumber" hidden>
+    <h1 id="playerOneNumHeading" class="heading">
+        player - 2
+</h1>
+
+<form>
+    <input
+    id="playerOneNumInput"
+    class="game-input"
+    type="text"
+    placeholder="Give a number"
+/>
+</form>
+<button id="playerOneNumBtn" class="game-btn">
+    Let's Play
+</button>
+<h2 id="playerOneNumError" class="error-message" hidden>
+    Please give a number
+</h2>
+
+</div>
+<!-- Player Two Input Start -->
+
+<!-- Result -->
+<div class="game-container" id="result" hidden>
+    <h2 id="resultText" class="heading">Win</h2>
+</div>
+    
+<!-- Result -->
+
+<script src="./JS/script.js"></script>
+</body>
+</html>
+
+
+
+
+
