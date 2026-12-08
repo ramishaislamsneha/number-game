@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -14,11 +15,11 @@
 <body>
 
     <!-- Player One Name Start -->
-    <div class="game-container" id="playerOnen">
+    <div class="game-container" id="playerOneName">
         <h1 class="heading">Wanna Play game?</h1>
         <form>
             <input 
-            id="playerOneNumberInput"
+            id="playerOneNameInput"
             class="game-input"
             type="text"
             placeholder="What is your name?(player-1)"
@@ -28,7 +29,7 @@
     Start Game
 </button>
 
-<h2 id="playerOneError" class="error-message" hidden>
+<h2 id="playerOneNameError" class="error-message" hidden>
     Name Is Missing
 </h2>
 </div>
@@ -63,20 +64,23 @@
 
 <div class="game-container" id="playerTwoName" hidden>
     <h1 class="heading">Wanna Play game</h1>
-    <form>
-        <input
+    
+<form>
+    <input
         id="playerTwoNameInput"
         class="game-input"
         type="text"
         placeholder="What is your name?(player-2)"
-        />
-        <button id="playerTwoNameBtn" class="game-btn">Start Game
+    />
 
-        </button>
-        <h2 id="playerTwoNameError" class="error-message" hidden>
-       Name Is Missing  
-        </h2>
-    </form>
+    <button type="button" id="playerTwoNameBtn" class="game-btn">
+        Start Game
+    </button>
+</form>
+
+<h2 id="playerTwoNameError" class="error-message" hidden>
+    Name Is Missing
+</h2>
 
 </div>
 
@@ -84,28 +88,28 @@
 
 <!-- Player Two Input Start -->
 
-<div class="game-container" id="playerOneNumber" hidden>
-    <h1 id="playerOneNumHeading" class="heading">
+<div class="game-container" id="playerTwoNumber" hidden>
+    <h1 id="playerTwoNumHeading" class="heading">
         player - 2
 </h1>
 
 <form>
     <input
-    id="playerOneNumInput"
+    id="playerTwoNumInput"
     class="game-input"
     type="text"
     placeholder="Give a number"
 />
 </form>
-<button id="playerOneNumBtn" class="game-btn">
+<button id="playerTwoNumBtn" class="game-btn">
     Let's Play
 </button>
-<h2 id="playerOneNumError" class="error-message" hidden>
+<h2 id="playerTwoNumError" class="error-message" hidden>
     Please give a number
 </h2>
 
 </div>
-<!-- Player Two Input Start -->
+<!-- Player Two Input End -->
 
 <!-- Result -->
 <div class="game-container" id="result" hidden>
@@ -117,8 +121,6 @@
 <script src="./JS/script.js"></script>
 </body>
 </html>
-
-
 
 
 
